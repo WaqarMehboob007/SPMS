@@ -52,7 +52,7 @@ export default function Sidebar({ open, setOpen }: SidebarProps) {
           <div className="flex items-center justify-between p-4 border-b border-border">
             {open && (
               <div className="flex items-center gap-3">
-                <div className="w-8 h-8 bg-gradient-to-br from-primary to-primary rounded-lg flex items-center justify-center">
+                <div className="w-8 h-8 bg-linear-to-br from-primary to-primary rounded-lg flex items-center justify-center">
                   <span className="text-primary-foreground font-bold">S</span>
                 </div>
                 <span className="font-bold text-foreground text-lg">Satellite</span>
@@ -88,7 +88,7 @@ export default function Sidebar({ open, setOpen }: SidebarProps) {
                   )}
                   title={item.label}
                 >
-                  <Icon className="w-5 h-5 flex-shrink-0" />
+                  <Icon className="w-5 h-5 shrink-0" />
                   {open && <span className="text-sm font-medium">{item.label}</span>}
                 </Link>
               );
